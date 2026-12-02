@@ -115,7 +115,8 @@ Five themes came back.
 
 The framework was not designed as a general-purpose methodology and then applied to Cardano. Each component answers a specific failure documented in the Milestone 1 audit, which is why there are four of them rather than one integrated model.
 
-&#91;embedded content: audit findings mapped to components\]
+![Design Rationale](Design-Rationale.png)
+
 
 **D1 answers the definition and linkage failures.** A single shared structure gives the ecosystem one meaning for the word vertical and one way to express how a vertical touches the chain. Because the chain must be completed before funding is considered, it also closes off the selection problem: the framework's qualification tests, set out separately from this method, decide whether something is a vertical at all, and the chain's credibility decides whether it is ready for coordinated activation.
 
