@@ -40,7 +40,6 @@ The Milestone 1 report also set out five Phase 2 activities. Their status is sta
 | Conduct 10–12 structured interviews with vertical leads, dApp builders, BD professionals and DReps | Complete on conversations, partial on participants. Twelve structured conversations were held with nine participants between 31 July and 4 November 2026. Participants and dates are listed in D5. |
 | Iterate the framework based on expert input, stress-testing the Impact Vertical Chain template against multiple hypothetical verticals | Partial. The template was applied end to end to one vertical, agriculture and supply chains. That application produced the most material change in the framework this milestone. Application to the remaining two verticals is Milestone 3. |
 | Validate the Bottleneck & Enabler Taxonomy with practitioners from at least 3 different ecosystem domains | Partial. The taxonomy was discussed with participants across governance, the founding entities and ecosystem projects, but not yet with commercial practitioners from three distinct industries. |
-| Host a live community workshop presenting the draft framework to ~30 community members | Not yet held. Scheduled for Thursday 3 December 2026, live on X, open to questions from the floor. What the session changes will be documented and submitted with the final milestone. |
 | Finalise and publish the complete framework documentation on the Intersect platform | Complete. This submission. |
  
 ## Evidence
